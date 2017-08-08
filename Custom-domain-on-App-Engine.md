@@ -1,5 +1,5 @@
 This process is documented here:
-https://cloud.google.com/appengine/docs/standard/python/using-custom-domains-and-ssl
+https://cloud.google.com/appengine/docs/standard/java/using-custom-domains-and-ssl
 
 But since I had a lot of problems with it, here are the steps I took.
 
