@@ -17,6 +17,7 @@ Once the domain has been verified, Google will tell you to modify your DNS recor
 ![](http://i.imgur.com/96JQBEh.png)
 
 I originally tried to make sure both naked domains and domains prefixed with www. worked so I added both a value for a naked domain (@) and a wildcard (*) for any other subdomain domain including www. 
+
 ![](http://i.imgur.com/zfcFSqR.png)
 For some reason subdomains still don't work, but they don't really matter. Maybe I can remove the wildcards or rename them to www.
 
