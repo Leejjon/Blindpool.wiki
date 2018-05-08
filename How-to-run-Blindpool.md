@@ -11,5 +11,5 @@ The project is build using maven.
 
 So... 
 - Type `mvn clean install` to build the project.
-- Type `mvn appengine-maven-plugin:run` to run it locally.
-- Type `mvn appengine-maven-plugin:deploy` to deploy it to app engine in the cloud.
+- Type `mvn appengine:run` to run it locally.
+- Type `mvn appengine:deploy` to deploy it to app engine in the cloud.
