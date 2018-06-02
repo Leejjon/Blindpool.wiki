@@ -13,3 +13,5 @@ So...
 - Type `mvn clean install` to build the project.
 - Type `mvn appengine:run` to run it locally.
 - Type `mvn appengine:deploy` to deploy it to app engine in the cloud.
+
+If there are updates for the gcloud command use 'gcloud components update'.
