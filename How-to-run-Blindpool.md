@@ -1,3 +1,8 @@
+# Frontend
+See npm instructions.
+- Run `npm run build`
+
+# Backend
 You need the following stuff available on the command prompt:
 - Java 8
 - Maven 3.3.9
