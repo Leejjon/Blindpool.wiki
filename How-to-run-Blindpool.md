@@ -18,6 +18,9 @@ We have two services:
 - default - The react frontend hosted by appengine nodejs standard. I wanted to call this "frontend", but app engine requires you to have one called default.
 - backend - The backend hosted by appengine java standard. 
 
+When you want to update the dispatch.yaml file:
+- Modify the file, save and run `gcloud app deploy dispatch.yaml`
+
 # Frontend
 See npm instructions.
 - Run `npm start` to start a local dev server.
