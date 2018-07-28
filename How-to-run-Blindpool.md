@@ -20,6 +20,7 @@ We have two services:
 
 # Frontend
 See npm instructions.
+- Run `npm start` to start a local dev server.
 - Run `npm run build`
 
 - Run `gcloud app deploy` in the frontend folder.
