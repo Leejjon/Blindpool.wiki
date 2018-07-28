@@ -1,9 +1,9 @@
 # Setting up
 You need the following stuff available on the command prompt:
 - Google Cloud SDK 164.0.0
+- NPM 6.2.0 (for frontend only)
 - Java 8 (for backend only)
 - Maven 3.3.9 (for backend only)
-- NPM 6.2.0 (for frontend only)
 
 Some extra steps to get the Google Cloud SDK working:
 - Have a Google Cloud Account set up using 'gcloud init'. 
