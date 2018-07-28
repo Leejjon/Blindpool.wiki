@@ -9,6 +9,15 @@ Some extra steps to get the Google Cloud SDK working:
 - Have a Google Cloud Account set up using 'gcloud init'. 
 - Have the app-engine-java extensions installed using the 'gcloud components install app-engine-java' (as of writing version 1.9.54).
 
+If there are updates for the gcloud command use 'gcloud components update'.
+
+# dispatch.yaml routing file
+In the root folder of the project, you will find the dispatch.yaml file where is defined which url goes where. The main url is blindepoule.appspot.com, and different paths can be routed to different services.
+
+We have two services:
+- default - The react frontend hosted by appengine nodejs standard. I wanted to call this frontend, but app engine requires you to have one called default.
+- backend - The backend hosted by appengine java standard. 
+
 # Frontend
 See npm instructions.
 - Run `npm run build`
@@ -22,5 +31,3 @@ So...
 - Type `mvn clean install` to build the project.
 - Type `mvn appengine:run` to run it locally.
 - Type `mvn appengine:deploy` to deploy it to app engine in the cloud.
-
-If there are updates for the gcloud command use 'gcloud components update'.
