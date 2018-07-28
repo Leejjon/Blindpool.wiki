@@ -15,7 +15,7 @@ If there are updates for the gcloud command use 'gcloud components update'.
 In the root folder of the project, you will find the dispatch.yaml file where is defined which url goes where. The main url is blindepoule.appspot.com, and different paths can be routed to different services.
 
 We have two services:
-- default - The react frontend hosted by appengine nodejs standard. I wanted to call this frontend, but app engine requires you to have one called default.
+- default - The react frontend hosted by appengine nodejs standard. I wanted to call this "frontend", but app engine requires you to have one called default.
 - backend - The backend hosted by appengine java standard. 
 
 # Frontend
