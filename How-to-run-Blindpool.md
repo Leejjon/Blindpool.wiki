@@ -31,8 +31,7 @@ When you want to update the dispatch.yaml file:
 ## Commands
 - Run `npm start` to start a local dev server.
 - Run `npm run build`
-
-- Run `gcloud app deploy` in the frontend folder.
+- Run `gcloud app deploy --version=5` in the frontend folder.
 
 # Backend
 The project is build using maven. 
