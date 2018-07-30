@@ -22,7 +22,13 @@ When you want to update the dispatch.yaml file:
 - Modify the file, save and run `gcloud app deploy dispatch.yaml`
 
 # Frontend
-See npm instructions.
+## Updating npm on Windows 10
+- Run PowerShell as Administrator
+- Run `Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force`
+- Run `npm install -g npm-windows-upgrade`
+- Run `npm-windows-upgrade`
+
+## Commands
 - Run `npm start` to start a local dev server.
 - Run `npm run build`
 
