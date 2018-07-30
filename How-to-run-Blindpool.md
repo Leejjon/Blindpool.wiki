@@ -28,10 +28,10 @@ When you want to update the dispatch.yaml file:
 - Run `npm install -g npm-windows-upgrade`
 - Run `npm-windows-upgrade`
 
-## Commands
+## Commands (executed in frontend folder)
 - Run `npm start` to start a local dev server.
-- Run `npm run build`
-- Run `gcloud app deploy --version=5` in the frontend folder.
+- Run `npm run build` to create a build of only static files that can be uploaded.
+- Run `gcloud app deploy --version=5` to deploy to Google App engine.
 
 # Backend
 The project is build using maven. 
