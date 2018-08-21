@@ -31,7 +31,7 @@ When you want to update the dispatch.yaml file:
 ## Commands (executed in frontend folder)
 - Run `npm start` to start a local dev server.
 - Run `npm run build` to create a build of only static files that can be uploaded.
-- Run `gcloud app deploy --version=5` to deploy to Google App engine.
+- Run `gcloud app deploy --version=5` to deploy to Google App engine. If you don't want to override the production environment, use the --no-promote flag.
 
 # Backend
 The project is build using maven. 
