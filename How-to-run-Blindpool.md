@@ -2,8 +2,8 @@
 You need the following stuff available on the command prompt:
 - Google Cloud SDK 164.0.0
 - NPM 6.2.0 (for frontend only)
-- Java 8 (for backend only)
-- Maven 3.3.9 (for backend only)
+- Java 11 (for backend only)
+- Maven 3.6.0 (for backend only)
 
 Some extra steps to get the Google Cloud SDK working:
 - Have a Google Cloud Account set up using 'gcloud init'. 
@@ -22,12 +22,6 @@ When you want to update the dispatch.yaml file:
 - Modify the file, save and run `gcloud app deploy dispatch.yaml`
 
 # Frontend
-## Updating npm on Windows 10
-- Run PowerShell as Administrator
-- Run `Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force`
-- Run `npm install -g npm-windows-upgrade`
-- Run `npm-windows-upgrade`
-
 ## Commands (executed in frontend folder)
 - Run `npm start` to start a local dev server.
 - Run `npm run build` to create a build of only static files that can be uploaded.
@@ -37,6 +31,10 @@ When you want to update the dispatch.yaml file:
 The project is build using maven. 
 
 So... 
+
+
+- Type `gcloud beta emulators datastore start` to run Google Datastore locally (Windows)
+- Type `gcloud beta emulators datastore env-init > set_vars.cmd && set_vars.cmd` to set the correct environment variables (Windows)
 - Type `mvn clean install` to build the project.
-- Type `mvn appengine:run` to run it locally.
+- Type `mvn exec:exec` to run it locally.
 - Type `mvn appengine:deploy` to deploy it to app engine in the cloud.
