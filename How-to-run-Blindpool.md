@@ -32,9 +32,9 @@ The project is build using maven.
 
 So... 
 
-
+- Open the Google Cloud SDK command prompt and type `gcloud beta emulators datastore env-init` to set generate a set_vars.cmd (Windows)
 - Type `gcloud beta emulators datastore start` to run Google Datastore locally (Windows)
-- Type `gcloud beta emulators datastore env-init > set_vars.cmd && set_vars.cmd` to set the correct environment variables (Windows)
+- Open a second command prompt (can be a normal one) and type `set_vars.cmd`
 - Type `mvn clean install` to build the project.
 - Type `mvn exec:exec` to run it locally.
 - Type `mvn appengine:deploy` to deploy it to app engine in the cloud.
