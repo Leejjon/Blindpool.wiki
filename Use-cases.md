@@ -4,3 +4,4 @@
 
 
 # View an existing pool
+![View a pool](https://app.lucidchart.com/publicSegments/view/bea11330-444b-4c7a-a377-f50d756b025a/image.png)
