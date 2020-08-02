@@ -1,2 +1,1 @@
-https://app.lucidchart.com/documents/view/83a24c54-e0e7-4079-92eb-75a007d4c771/0_0
-
+![Creating a pool](https://app.lucidchart.com/publicSegments/view/d27e487e-0ff3-4d62-a920-0860cf3617c3/image.png)
