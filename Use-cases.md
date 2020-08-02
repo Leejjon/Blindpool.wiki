@@ -1,5 +1,5 @@
 # Create a new pool
-![Create a new pool](https://app.lucidchart.com/publicSegments/view/c7cdf79b-5e14-4b25-aa2e-9ea0a9102a56/image.png)
+![Create a new pool](https://app.lucidchart.com/publicSegments/view/b3bc5770-4f79-49a3-81ef-54e7d30052bb/image.png)
 
 
 
