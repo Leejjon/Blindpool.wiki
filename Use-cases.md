@@ -1,6 +1,4 @@
 # Create a new pool
-![Create a new pool](https://app.lucidchart.com/publicSegments/view/9917eefb-c084-421a-b2d1-e657e6e4e91f/image.png)
-
 ![Create a new pool](https://docs.google.com/drawings/d/e/2PACX-1vQLn9_fJ8z0j8eOO0G07RD3gtsIcSVlr3Ri-xp8y9PRdpflNhZRj9HbeKAYSQE2kIY8a3pwvALzOCSD/pub?w=1177&h=626)
 
 
