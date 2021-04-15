@@ -7,4 +7,4 @@
 ![View a pool](https://docs.google.com/drawings/d/e/2PACX-1vRWrlyhyFiUVf5ErIKmvgSSP1LTMJONCdkOuQcwIHQAIeMsNFUT-lOCOa7jPkf76M51i32_TppASRJh/pub?w=1064&h=402)
 
 # Sync matches
-![Sync matches](https://lucid.app/publicSegments/view/f8b21799-d50a-418f-9270-a8babc720d92/image.png)
+![Sync matches](https://docs.google.com/drawings/d/e/2PACX-1vTWG5SrNfjMhITXt-VJL_OWCGboCqGLMZje33LmkRLZhWGYAOcn2CclyPALutKnEWO1MDcEQj_-W2Bm/pub?w=848&h=394)
