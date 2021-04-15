@@ -4,7 +4,7 @@
 
 
 # View an existing pool
-![View a pool](https://app.lucidchart.com/publicSegments/view/2cdb4f10-d686-42a0-a387-2e730b787839/image.png)
+![View a pool](https://docs.google.com/drawings/d/e/2PACX-1vRWrlyhyFiUVf5ErIKmvgSSP1LTMJONCdkOuQcwIHQAIeMsNFUT-lOCOa7jPkf76M51i32_TppASRJh/pub?w=1064&h=402)
 
 # Sync matches
 ![Sync matches](https://lucid.app/publicSegments/view/f8b21799-d50a-418f-9270-a8babc720d92/image.png)
